@@ -84,12 +84,6 @@ Everything profiled for Beeceptor is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/beeceptor/](https://apis.io/graphqls/beeceptor/beeceptor-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -102,6 +96,27 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Beeceptor Agentic Access](https://apis.io/agentic-access/beeceptor/beeceptor-agentic-access/)
 
+#### JSON Schema (10)
+
+The data models the API reads and writes.
+
+- [Certificate](https://apis.io/schemas/beeceptor/beeceptor-certificate/)
+- [EndpointSettings](https://apis.io/schemas/beeceptor/beeceptor-endpoint-settings/)
+- [Job](https://apis.io/schemas/beeceptor/beeceptor-job/)
+- [Pagination](https://apis.io/schemas/beeceptor/beeceptor-pagination/)
+- [PaginationNew](https://apis.io/schemas/beeceptor/beeceptor-pagination-new/)
+- [RequestLog](https://apis.io/schemas/beeceptor/beeceptor-request-log/)
+- [RequestLogVerbose](https://apis.io/schemas/beeceptor/beeceptor-request-log-verbose/)
+- [Rule](https://apis.io/schemas/beeceptor/beeceptor-rule/)
+- [RuleWithId](https://apis.io/schemas/beeceptor/beeceptor-rule-with-id/)
+- [StateItem](https://apis.io/schemas/beeceptor/beeceptor-state-item/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Beeceptor Context](https://apis.io/jsonld/beeceptor/beeceptor-context/)
+
 #### Collections (5)
 
 Postman and Open Collection request collections.
@@ -111,6 +126,12 @@ Postman and Open Collection request collections.
 - [Beeceptor Endpoint Settings Mock Rules API](https://apis.io/collections/beeceptor/open-beeceptor-mock-rules-api/)
 - [Beeceptor Endpoint Settings Request History API](https://apis.io/collections/beeceptor/open-beeceptor-request-history-api/)
 - [Beeceptor Endpoint Settings State Store API](https://apis.io/collections/beeceptor/open-beeceptor-state-store-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Beeceptor API Rules](https://apis.io/rules/beeceptor/beeceptor-rules/)
 
 #### Security (2)
 
@@ -142,10 +163,11 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://beeceptor.com)
+- [Documentation](https://docs.beeceptor.com/)
 - [Pricing](https://beeceptor.com/pricing/)
-- [Blog](https://beeceptor.com/blog/)
-- [Terms of service](https://beeceptor.com/terms-of-service/)
-- [Privacy policy](https://beeceptor.com/privacy-policy/)
+- [Changelog](https://beeceptor.com/changelog/)
+- [Terms of service](https://beeceptor.com/pages/terms-of-service/)
+- [Privacy policy](https://beeceptor.com/pages/privacy/)
 - [GitHub](https://github.com/beeceptor)
 - [Status](https://beeceptorstatus.statuspage.io)
 
