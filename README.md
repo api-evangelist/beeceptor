@@ -173,18 +173,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.2** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 38.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
-| Contract quality | 51.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 23.7 |
+| Contract quality | 59.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 40.7** — agent-ready (gated down from agent-native)
+**Agent readiness 39.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,8 +209,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/beeceptor/](https://apis.io/providers/beeceptor/).
 
